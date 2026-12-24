@@ -28,7 +28,7 @@
 | 名字 | 一句话 |
 |---|---|
 | 💽 [**storage-analyzer（清理垃圾）**](#-storage-analyzer清理垃圾) | 一句话扫描 Mac / Windows 整机磁盘，三色分级给清理决策，网页上一键移废纸篓 |
-| 🔥 [**aihot（AI HOT 资讯查询）**](#-aihotai-hot-资讯查询) | 让 Agent 用一句话拿到 aihot.virxact.com 每天的 AI HOT 日报和全部 AI 动态，无需 API Key |
+| 🔥 [**aihot（AI HOT 资讯查询）**](#-aihotai-hot-资讯查询) | 让 Agent 用一句话拿到 aihot.news 的 AI HOT 日报、精选和 AI 动态，无需 API Key |
 | 🧹 [**neat-freak（洁癖）**](#-neat-freak洁癖) | 干完活跑一下 `/neat`，自动把你这次改的东西跟项目文档、CLAUDE.md、Agent 记忆全部对齐 |
 | 🔭 [**hv-analysis（横纵分析法）**](#-hv-analysis横纵分析法) | 想搞懂一个产品/公司/概念是怎么回事，丢给它，给你一份万字 PDF 研究报告 |
 | ✍️ [**khazix-writer（长文写作）**](#-khazix-writer长文写作) | 装上之后，Agent 按内置口吻和节奏写公众号长文 |
@@ -44,6 +44,8 @@
 ```
 
 把 `<skill-name>` 换成你想装的那个，比如 `neat-freak`、`hv-analysis`、`khazix-writer`。Agent 会自己 clone 到对应目录，不用你操心路径。
+
+AIHOT 例外：请使用 [AIHOT 官方安装入口](https://aihot.news/aihot-skill/README.md)，不再从本仓库安装旧版。
 
 ---
 
@@ -100,7 +102,7 @@ storage analysis
 
 > *"AI 圈一天发太多东西，等我反应过来已经过气了——干脆让 Agent 帮我每天扫一遍。"*
 
-让支持 SKILL.md 的 Agent 用最自然的中文一句话拿到 [aihot.virxact.com](https://aihot.virxact.com) 每天的 AI HOT 日报和全部 AI 动态。无需 API Key、无需配 MCP server。
+让支持 SKILL.md 的 Agent 用一句话查询 [AIHOT](https://aihot.news) 的精选、热点、日报及 AI 动态，无需 API Key。新版由 AIHOT 官方维护。
 
 **它能做什么**
 
@@ -122,13 +124,15 @@ storage analysis
 
 **🌐 跨平台**：Claude Code · Codex CLI · Cursor · Gemini CLI · OpenCode · Cline · Windsurf
 
-**🇨🇳 国内直链**（无需翻墙）：
+**官方安装 / 更新**：
 
 ```
-curl -fsSL https://aihot.virxact.com/aihot-skill/install.sh | bash
+请安装或更新 AIHOT Skill：https://aihot.news/aihot-skill/README.md
 ```
 
-→ [SKILL.md](./aihot/SKILL.md) · [aihot.virxact.com](https://aihot.virxact.com) · [接入指南](https://aihot.virxact.com/agent)
+请按官方说明选择实际使用的 Agent 和安装路径。旧 API 已停止服务，本仓库仅保留 [兼容入口](./aihot/SKILL.md)。
+
+→ [官方安装指南](https://aihot.news/aihot-skill/README.md) · [AIHOT](https://aihot.news) · [接入指南](https://aihot.news/agent)
 
 </td></tr>
 </table>
