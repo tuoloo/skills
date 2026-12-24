@@ -28,7 +28,7 @@ Every skill here is a structured instruction set that agents load directly. Foll
 | Name | One-liner |
 |---|---|
 | 💽 [**storage-analyzer**](#-storage-analyzer) | One sentence to scan your whole Mac / Windows drive: three-tier cleanup plan and one-click trash from the browser |
-| 🔥 [**aihot**](#-aihot-ai-hot-news-query) | Lets your agent pull AI HOT's daily report and all AI news from aihot.virxact.com with one Chinese sentence, no API key |
+| 🔥 [**aihot**](#-aihot-ai-hot-news-query) | Lets your agent pull AIHOT daily reports, highlights and AI news from aihot.news with one Chinese sentence, no API key |
 | 🧹 [**neat-freak**](#-neat-freak) | After a session, run `/neat` to reconcile your project docs, CLAUDE.md, and agent memory with the code |
 | 🔭 [**hv-analysis**](#-hv-analysis-horizontal-vertical-analysis) | Drop a product/company/concept into it and get a 10k-30k word PDF research report |
 | ✍️ [**khazix-writer**](#-khazix-writer) | Makes the agent write Chinese long-form articles with an encoded voice and rhythm |
@@ -44,6 +44,8 @@ Install this skill: https://github.com/tuoloo/skills/tree/main/<skill-name>
 ```
 
 Replace `<skill-name>` with the one you want — e.g. `neat-freak`, `hv-analysis`, `khazix-writer`. The agent will clone it into the right directory for you.
+
+AIHOT is an exception: use the [official AIHOT installation guide](https://aihot.news/aihot-skill/README.md) rather than installing the legacy copy from this repository.
 
 ---
 
@@ -100,7 +102,7 @@ storage analysis
 
 > *"The AI world ships too much in a day. By the time I notice, it's already old news — let an agent scan it for me."*
 
-Lets any SKILL.md-supporting agent pull AI HOT's daily report and all AI news from [aihot.virxact.com](https://aihot.virxact.com) with one natural Chinese sentence. No API key, no MCP server config.
+Lets agents query [AIHOT](https://aihot.news) for highlights, news, trending topics and daily reports. No API key is needed. The new version is maintained by AIHOT.
 
 **What it can do**
 
@@ -122,13 +124,15 @@ Lets any SKILL.md-supporting agent pull AI HOT's daily report and all AI news fr
 
 **🌐 Cross-platform**: Claude Code · Codex CLI · Cursor · Gemini CLI · OpenCode · Cline · Windsurf
 
-**🇨🇳 China-friendly direct install** (no GitHub access needed):
+**Official installation / update**:
 
 ```
-curl -fsSL https://aihot.virxact.com/aihot-skill/install.sh | bash
+Install or update the AIHOT Skill: https://aihot.news/aihot-skill/README.md
 ```
 
-→ [SKILL.md](./aihot/SKILL.md) · [aihot.virxact.com](https://aihot.virxact.com) · [Integration guide](https://aihot.virxact.com/agent)
+Follow the official guide for your agent and installation location. The old API has been retired; this repository retains a [compatibility entry](./aihot/SKILL.md) only.
+
+→ [Official installation guide](https://aihot.news/aihot-skill/README.md) · [AIHOT](https://aihot.news) · [Integration guide](https://aihot.news/agent)
 
 </td></tr>
 </table>
